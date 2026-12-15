@@ -1,0 +1,25 @@
+{
+  "name": "Made for Ouboet",
+  "short_name": "Ouboet",
+  "description": "A little world of colour, made especially for Ouboet.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F9F3F1",
+  "theme_color": "#59415F",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
