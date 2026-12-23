@@ -1,4 +1,4 @@
-const CACHE_NAME = 'made-for-ouboet-gift-v6-woodland';
+const CACHE_NAME = 'made-for-ouboet-gift-v8-ouboet';
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon.png", "./art/ouboet-in-bloom.svg", "./art/ouboet-in-bloom.jpg", "./art/chris-in-bloom.svg", "./art/chris-in-bloom.jpg", "./art/ouboet-coffee.svg", "./art/ouboet-coffee.jpg", "./art/peony-bouquet.svg", "./art/peony-bouquet.jpg", "./art/petal-mandala.svg", "./art/petal-mandala.jpg"];
 self.addEventListener('install', event => { event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('made-for-ouboet-') && key !== CACHE_NAME).map(key => caches.delete(key))))); self.clients.claim(); });
